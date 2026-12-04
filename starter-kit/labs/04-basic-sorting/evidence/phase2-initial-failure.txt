@@ -1,0 +1,11 @@
+FAIL: Supplied: bubbleSort [5, 3, 1]
+      BubbleSort failed
+FAIL: Student-authored: bubbleSort duplicate values
+      BubbleSort failed on duplicates: expected [1, 1, 2, 3, 3], got [3, 1, 3, 2, 1]
+FAIL: Student-authored: bubbleSort reverse-sorted input
+      BubbleSort failed on reverse-sorted input: expected [1, 2, 3, 4, 5], got [5, 4, 3, 2, 1]
+PASS: Boundary: bubbleSort empty input
+PASS: Boundary: bubbleSort single item
+PASS: Boundary: bubbleSort already sorted
+
+3 test(s) failed.

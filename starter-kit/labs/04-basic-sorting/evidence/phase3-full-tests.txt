@@ -1,0 +1,49 @@
+Before: [5, 3, 1]
+After:  [1, 3, 5]
+Bubble Sort: comparisons=3, writes=6, swaps=3
+PASS: Supplied: bubbleSort [5, 3, 1]
+Before: [3, 1, 3, 2, 1]
+After:  [1, 1, 2, 3, 3]
+Bubble Sort: comparisons=10, writes=12, swaps=6
+PASS: Student-authored: bubbleSort duplicate values
+Before: [5, 4, 3, 2, 1]
+After:  [1, 2, 3, 4, 5]
+Bubble Sort: comparisons=10, writes=20, swaps=10
+PASS: Student-authored: bubbleSort reverse-sorted input
+Before: []
+After:  []
+Bubble Sort: comparisons=0, writes=0, swaps=0
+PASS: Boundary: bubbleSort empty input
+Before: [42]
+After:  [42]
+Bubble Sort: comparisons=0, writes=0, swaps=0
+PASS: Boundary: bubbleSort single item
+Before: [1, 2, 3, 4, 5]
+After:  [1, 2, 3, 4, 5]
+Bubble Sort: comparisons=4, writes=0, swaps=0
+PASS: Boundary: bubbleSort already sorted
+PASS: All sorts: empty input
+PASS: All sorts: single item
+PASS: All sorts: two items
+PASS: All sorts: already sorted
+PASS: All sorts: reverse sorted
+PASS: All sorts: duplicate values
+PASS: All sorts: all values equal
+PASS: All sorts: negative and extreme values
+PASS: Counters: bubbleSort small input
+PASS: Counters: selectionSort small input
+PASS: Counters: insertionSort small input
+PASS: Counters: formula checks at n = 10
+PASS: Counters: manual trace array [7, 3, 9, 2, 5]
+PASS: Counters: SortStats reset
+PASS: Students: stable grade ties
+PASS: Students: alphabetical by name
+PASS: Students: case-insensitive name tie is stable
+PASS: Students: information preserved
+PASS: Students: empty and single input
+PASS: Invalid: null int array rejected
+PASS: Invalid: null student array rejected
+PASS: Invalid: null student element rejected
+PASS: Invalid: blank student name rejected
+
+Test passed.

@@ -1,0 +1,3 @@
+COMMAND: Select-String -Path src\*.java -Pattern 'Arrays\.sort|Collections\.sort|\.sort\('
+MATCH_COUNT: 0
+No library sorting calls found in src/.

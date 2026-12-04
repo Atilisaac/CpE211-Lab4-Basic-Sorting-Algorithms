@@ -1,0 +1,6 @@
+COMMAND: java -cp out LabTestRunner (no -ea)
+EXIT_CODE: 1
+
+Exception in thread "main" java.lang.IllegalStateException: Assertions are disabled. Run with: java -ea -cp out LabTestRunner
+	at LabTestRunner.requireAssertionsEnabled(LabTestRunner.java:183)
+	at LabTestRunner.main(LabTestRunner.java:5)

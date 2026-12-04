@@ -1,0 +1,26 @@
+Before: [5, 3, 1]
+After:  [1, 3, 5]
+Bubble Sort: comparisons=3, writes=6, swaps=3
+PASS: Supplied: bubbleSort [5, 3, 1]
+Before: [3, 1, 3, 2, 1]
+After:  [1, 1, 2, 3, 3]
+Bubble Sort: comparisons=10, writes=12, swaps=6
+PASS: Student-authored: bubbleSort duplicate values
+Before: [5, 4, 3, 2, 1]
+After:  [1, 2, 3, 4, 5]
+Bubble Sort: comparisons=10, writes=20, swaps=10
+PASS: Student-authored: bubbleSort reverse-sorted input
+Before: []
+After:  []
+Bubble Sort: comparisons=0, writes=0, swaps=0
+PASS: Boundary: bubbleSort empty input
+Before: [42]
+After:  [42]
+Bubble Sort: comparisons=0, writes=0, swaps=0
+PASS: Boundary: bubbleSort single item
+Before: [1, 2, 3, 4, 5]
+After:  [1, 2, 3, 4, 5]
+Bubble Sort: comparisons=4, writes=0, swaps=0
+PASS: Boundary: bubbleSort already sorted
+
+Test passed.

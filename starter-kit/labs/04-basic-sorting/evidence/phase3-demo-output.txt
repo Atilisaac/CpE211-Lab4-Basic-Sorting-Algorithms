@@ -1,0 +1,53 @@
+=== Task 1: Array-Based Sorting ===
+Bubble Sort before: [7, 3, 9, 2, 5]
+Bubble Sort after:  [2, 3, 5, 7, 9]
+Bubble Sort stats:  comparisons=10, writes=12, swaps=6
+
+Selection Sort before: [7, 3, 9, 2, 5]
+Selection Sort after:  [2, 3, 5, 7, 9]
+Selection Sort stats:  comparisons=10, writes=4, swaps=2
+
+Insertion Sort before: [7, 3, 9, 2, 5]
+Insertion Sort after:  [2, 3, 5, 7, 9]
+Insertion Sort stats:  comparisons=8, writes=10, swaps=0
+
+=== Task 2: Object-Based Sorting ===
+Before grade sort: [Alice (90), Bob (85), Cara (90), Dan (85), Eve (90)]
+After grade sort:  [Bob (85), Dan (85), Alice (90), Cara (90), Eve (90)]
+Stable tie check:  Bob stays before Dan; Alice stays before Cara before Eve.
+
+Before name sort: [Charlie (88), alice (91), Bob (75)]
+After name sort:  [alice (91), Bob (75), Charlie (88)]
+
+=== Dataset Comparison ===
+Shape              Size Algorithm     Comparisons     Writes      Swaps
+sorted               10 Bubble                  9          0          0
+sorted               10 Selection              45          0          0
+sorted               10 Insertion               9          9          0
+sorted              100 Bubble                 99          0          0
+sorted              100 Selection            4950          0          0
+sorted              100 Insertion              99         99          0
+sorted             1000 Bubble                999          0          0
+sorted             1000 Selection          499500          0          0
+sorted             1000 Insertion             999        999          0
+
+reverse              10 Bubble                 45         90         45
+reverse              10 Selection              45         10          5
+reverse              10 Insertion              45         54          0
+reverse             100 Bubble               4950       9900       4950
+reverse             100 Selection            4950        100         50
+reverse             100 Insertion            4950       5049          0
+reverse            1000 Bubble             499500     999000     499500
+reverse            1000 Selection          499500       1000        500
+reverse            1000 Insertion          499500     500499          0
+
+duplicate-heavy      10 Bubble                 35         20         10
+duplicate-heavy      10 Selection              45         12          6
+duplicate-heavy      10 Insertion              19         19          0
+duplicate-heavy     100 Bubble               4697       3800       1900
+duplicate-heavy     100 Selection            4950        156         78
+duplicate-heavy     100 Insertion            1999       1999          0
+duplicate-heavy    1000 Bubble             478997     398000     199000
+duplicate-heavy    1000 Selection          499500       1598        799
+duplicate-heavy    1000 Insertion          199999     199999          0
+
