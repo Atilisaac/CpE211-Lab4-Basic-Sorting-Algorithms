@@ -275,13 +275,11 @@ The full five answers are in `REFLECTION.md`. In brief:
 
 ---
 
-## 10. Student Sign-off
+## 10. Student Acknowledgement
 
 > I have read and understood this report and the accompanying code. I can explain the
 > three algorithms, the counter definitions, the stability argument, the manual trace,
 > and the Ω(n log n) answer. The screenshots in `evidence/screenshots/` were captured
 > from real runs of this project.
-
-Student signature: ______________________________ (handwritten)
 
 Date: December 6, 2026

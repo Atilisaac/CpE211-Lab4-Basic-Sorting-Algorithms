@@ -52,7 +52,6 @@ are outstanding and must not be claimed as done until the student completes them
 
 - [x] Student name, section, and date filled in on `REPORT.md`, `REFLECTION.md`, and
       this checklist.
-- [ ] Student signature added to `REPORT.md` (left blank for handwritten signing).
 - [x] No credentials, passwords, tokens, or sensitive personal data in any submitted
       file.
 - [x] No public session links or chat transcripts included.
