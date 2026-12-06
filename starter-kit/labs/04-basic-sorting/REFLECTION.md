@@ -1,5 +1,10 @@
 # Reflection — Lab 4: Basic Sorting Algorithms
 
+| Field | Value |
+|---|---|
+| Student name | Isaac Isaiah D. Atil |
+| Section | BSCPE-2 |
+| Date submitted | December 6, 2026 |
 
 ## 1. Which invariant or edge case caused the most difficult failure? Cite the failing test.
 

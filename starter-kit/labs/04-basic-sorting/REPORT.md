@@ -4,17 +4,16 @@
 |---|---|
 | Course | CpE 211 — Data Structures and Algorithms |
 | Lab code | DSA-WB-04 |
-| Student name | `<Your Name>` |
-| Section | `<Your Section>` |
-| Date submitted | `<Date>` |
-| Workspace | `labs/04-basic-sorting/` |
+| Student name | Isaac Isaiah D. Atil |
+| Section | BSCPE-2 |
+| Date submitted | December 6, 2026 |
+| Workspace | `starter-kit/labs/04-basic-sorting/` |
 
 > **AI-assistance disclosure:** this lab was completed with AI assistance in an
 > OpenCode session using the required PLAN → TEST → BUILD → AUDIT workflow. The
-> student must review, revise, and be able to explain every part before submitting.
-> The placeholders `<...>` above and in the reflection must be filled in by the
-> student. See `AGENT_LOG.md` for the phase-by-phase record and `REFLECTION.md` for
-> the five reflection answers.
+> student is responsible for reviewing and being able to explain every part before
+> submitting. See `AGENT_LOG.md` for the phase-by-phase record and `REFLECTION.md`
+> for the five reflection answers.
 
 ---
 
@@ -169,6 +168,10 @@ javac -Xlint:all -d out src/*.java test/*.java
 Evidence: `evidence/phase4-lint-compile.txt`. A scan confirms no library sorting
 calls in `src/` (`evidence/no-library-sort-scan.txt`).
 
+Console screenshots of the passing run are in
+`evidence/screenshots/01a-test-suite-pass-top.png` (start of the suite) and
+`evidence/screenshots/01b-test-suite-pass-bottom.png` (`Test passed.` and exit code).
+
 ---
 
 ## 6. Output
@@ -212,6 +215,11 @@ After name sort:  [alice (91), Bob (75), Charlie (88)]
 
 The demo also includes `shuffled` and `all-equal` shapes in
 `evidence/phase4-final-demo.txt`.
+
+Console screenshots of the demo are in
+`evidence/screenshots/02-demo-array-student.png` (array and student sorts, plus the
+start of the dataset table) and `evidence/screenshots/03-demo-dataset-continued.png`
+(rest of the dataset table).
 
 ---
 
@@ -271,8 +279,9 @@ The full five answers are in `REFLECTION.md`. In brief:
 
 > I have read and understood this report and the accompanying code. I can explain the
 > three algorithms, the counter definitions, the stability argument, the manual trace,
-> and the Ω(n log n) answer. I have filled in the personal placeholders and any
-> required screenshots.
+> and the Ω(n log n) answer. The screenshots in `evidence/screenshots/` were captured
+> from real runs of this project.
 
-Student signature: `<signature>`  
-Date: `<date>`
+Student signature: ______________________________ (handwritten)
+
+Date: December 6, 2026

@@ -1,7 +1,7 @@
 # Submission Checklist — Lab 4: Basic Sorting Algorithms
 
-Lab folder: `labs/04-basic-sorting/`
-Student: `<Your Name>` — Section `<Your Section>` — Date `<Date>`
+Lab folder: `starter-kit/labs/04-basic-sorting/`
+Student: Isaac Isaiah D. Atil — Section BSCPE-2 — Date December 6, 2026
 
 This checklist is honest about what has been verified and what the **student must
 still do**. Items marked `[x]` were verified in this workspace; items marked `[ ]`
@@ -42,18 +42,22 @@ are outstanding and must not be claimed as done until the student completes them
 - [x] Real test output captured in `evidence/phase4-final-tests.txt`.
 - [x] Real demo output captured in `evidence/phase4-final-demo.txt`.
 - [x] Baseline source hashes recorded in `evidence/baseline-hashes.txt`.
-- [ ] Screenshots, if the instructor requires them, captured by the student from real
-      runs. Do not fabricate screenshots.
+- [x] Four genuine console screenshots captured from real runs:
+      `evidence/screenshots/01a-test-suite-pass-top.png`,
+      `evidence/screenshots/01b-test-suite-pass-bottom.png`,
+      `evidence/screenshots/02-demo-array-student.png`, and
+      `evidence/screenshots/03-demo-dataset-continued.png`.
 
 ## Personal and submission hygiene
 
-- [ ] Student name, section, and date filled in on `REPORT.md`, `REFLECTION.md`, and
+- [x] Student name, section, and date filled in on `REPORT.md`, `REFLECTION.md`, and
       this checklist.
-- [ ] Student signature added to `REPORT.md`.
-- [ ] No credentials, passwords, tokens, or personal data in any submitted file.
-- [ ] No public session links or chat transcripts included.
-- [ ] `out/`, `*.class`, and temporary files removed from the submission.
-- [ ] Submission package contains only the lab folder contents (no unrelated
+- [ ] Student signature added to `REPORT.md` (left blank for handwritten signing).
+- [x] No credentials, passwords, tokens, or sensitive personal data in any submitted
+      file.
+- [x] No public session links or chat transcripts included.
+- [x] `out/`, `*.class`, and temporary files removed from the submission.
+- [x] Submission package contains only the lab folder contents (no unrelated
       projects).
 - [ ] Student has reviewed the AI-assisted work and accepts responsibility for it.
 
